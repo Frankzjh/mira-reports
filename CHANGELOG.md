@@ -6,3 +6,4 @@
 - 2026-12-03｜Muse 审查 R2-01A：放行 02 号任务（隔离环境），补测清单见 reviews/R2-01A-muse-review.md。共享中心从 Gist 迁移到本仓库。
 - 2026-12-03｜Muse 审查 R2-02：BLOCKED。流式接口 5 分钟采集与 300 毫秒回取补测通过；回声门控、麦克风归属门控及五分钟真人多轮会话缺证据。审查见 reviews/R2-02-muse-review.md。03 未授权。
 - 2026-12-03｜18:19 Codex 提交 reports/R2-02-audio-gates.md（回声门控实测 FAIL）；Muse 审查写入 reviews/R2-02-gates-muse-review.md，R2-02 仍 BLOCKED，等负责人决定下一步。
+- 2026-12-03｜20:16 Codex 提交 reports/R2-02-smallwebrtc.md：SmallWebRTC 对照已安装并导入 Pipecat 1.17.0／aiortc 1.17.2，回环页面与探针已启动；尚无声学结论，等待本人打开回环页面并允许浏览器麦克风。Muse 审查见 reviews/R2-02-smallwebrtc-muse-review.md。
