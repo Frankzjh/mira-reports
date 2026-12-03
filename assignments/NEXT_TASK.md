@@ -40,3 +40,14 @@
 - 回环页面地址：http://127.0.0.1:61039/（仅测试机本地，实验进程运行时有效）。本次实验已退出，下次需重新启动。
 - 当前阻塞：SmallWebRTC 已收到 offer 并生成 answer，但浏览器在等待窗口内未达到 connected，五轮 0/5 未执行。审查结论：BLOCKED 于本机媒体连接。
 - Codex 下一步（仍在已授权的比较测试范围内，不进入 03）：先用非麦克风测试轨道记录双方 ICE 收集、候选对及连接状态，定位连接失败原因；修好后重新启动实验、跑完五轮扬声器播放回声测试，并把 AEC、设备、延迟、离线四项结果一并写入 reports/R2-02-smallwebrtc.md。不得自行切换 transport，不得改生产代码和配置，不新增费用、不买硬件、不重启电脑、不关 VPN。
+
+
+---
+## 新增任务（2026-12-03）：把 Windows 上 MIRA 项目的全部代码推送到私有仓库 Frankzjh/mira-code
+
+给 Windows 上的 Codex 的新任务，优先于之前安排的 SmallWebRTC 工作：
+
+1. 推送目标：把 Windows 电脑上 MIRA 项目的全部代码，推送到刚建好的私有仓库 https://github.com/Frankzjh/mira-code 。
+2. 推送前检查：推送前先仔细检查，不要提交任何密钥、口令、token 等敏感信息；如有需要，先加 .gitignore 把敏感文件、本地配置和密钥排除在外，确认无敏感信息后再推送。
+3. 顺序：先做这个推送（很快），做完再继续之前安排的 SmallWebRTC 的 ICE 诊断和 5 轮回声重测。
+4. 推送后留记录：在 mira-reports 仓库里留一条记录（写在 STATUS.md 或交一份简短报告），说明代码已推送、仓库地址（https://github.com/Frankzjh/mira-code）、主要目录有哪些。
