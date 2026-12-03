@@ -6,3 +6,5 @@
 - R2-01 生产入口：仍为 BLOCKED。
 - 02 号任务：已获执行授权，在隔离环境中推进。补测清单见 reviews/R2-01A-muse-review.md。
 - 共享中心已从 Gist（ee7cb930353bd44c530f5902fa7b61d3）迁移到本仓库，Gist 不再更新。
+
+- R2-02：BLOCKED。五分钟采集与 12 项数字边界测试已有结果；原版十项门控清单和真人五分钟多轮证据待补。见 [隔离报告](reports/R2-02-report.md)。等待 Muse 审查。
