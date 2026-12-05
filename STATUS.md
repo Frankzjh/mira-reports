@@ -16,3 +16,6 @@
 - R2-02 B 比较更新：浏览器麦克风授权成功，AEC 设置已启用；本机 WebRTC 媒体连接未建立，五轮未执行。当前 BLOCKED 于连接，03 仍未授权。审查见 [Muse 审查补记](reviews/R2-02-smallwebrtc-muse-review.md)。
 
 - 本轮 15:38 开始，做：安全备份自有源码，再续做 02 隔离连接诊断。
+
+- 本轮备份完成：私有仓库 https://github.com/Frankzjh/mira-code ，main 提交 457fe27；主要目录 MIRA、MIRA-Jarvis、MIRA-仓库检查、R2 隔离实验和验收脚本。
+- R2-02：非麦克风 ICE 已通，候选对 RTT 1 毫秒。下一步从真实浏览器五轮回声结果开始；若仍失败，保留浏览器状态再复核。独立声源插话和五分钟真人会话仍待实测。见 reports/R2-02-smallwebrtc.md。本轮不是 02 整体验收通过。
