@@ -8,3 +8,5 @@
 - 2026-12-03｜18:19 Codex 提交 reports/R2-02-audio-gates.md（回声门控实测 FAIL）；Muse 审查写入 reviews/R2-02-gates-muse-review.md，R2-02 仍 BLOCKED，等负责人决定下一步。
 - 2026-12-03｜20:16 Codex 提交 reports/R2-02-smallwebrtc.md：SmallWebRTC 对照已安装并导入 Pipecat 1.17.0／aiortc 1.17.2，回环页面与探针已启动；尚无声学结论，等待本人打开回环页面并允许浏览器麦克风。Muse 审查见 reviews/R2-02-smallwebrtc-muse-review.md。
 - 2026-12-03｜22:06 Codex 补记 SmallWebRTC 进展：本人已授权浏览器麦克风（UGREEN CM564，48000 Hz，echoCancellation=true），回环页面 http://127.0.0.1:61039/ 实测 HTTP 200；但 SmallWebRTC offer/answer 后浏览器未达到 connected，五轮 0/5 未执行，BLOCKED 于本机媒体连接。Muse 补记审查见 reviews/R2-02-smallwebrtc-muse-review.md。03 仍未授权。
+
+- 2026-12-05｜Codex 15:38 轮次：MIRA 全部代码已推送到私有仓库 mira-code（main 提交 457fe27，已核实，.gitignore 已在）；非麦克风 ICE 对照连通（RTT 0.001 秒）。五轮真实扬声器回声测试仍待做。Muse 审查补记见 reviews/R2-02-smallwebrtc-muse-review.md。R2-02 仍 BLOCKED，03 未授权。
