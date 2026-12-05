@@ -1,6 +1,6 @@
 # MIRA 工程状态
 
-更新时间：2026-12-03
+更新时间：2026-12-05
 
 - R2-01A 隔离实验：软件交接 PASS；声卡物理采样连续性未独立验证。
 - R2-01 生产入口：仍为 BLOCKED。
@@ -19,3 +19,5 @@
 
 - 本轮备份完成：私有仓库 https://github.com/Frankzjh/mira-code ，main 提交 457fe27；主要目录 MIRA、MIRA-Jarvis、MIRA-仓库检查、R2 隔离实验和验收脚本。
 - R2-02：非麦克风 ICE 已通，候选对 RTT 1 毫秒。下一步从真实浏览器五轮回声结果开始；若仍失败，保留浏览器状态再复核。独立声源插话和五分钟真人会话仍待实测。见 reports/R2-02-smallwebrtc.md。本轮不是 02 整体验收通过。
+
+- 2026-12-05 16:00 Muse 审查：非麦克风 ICE 对照诊断通过（ICE connected，RTT 0.001 秒）；代码推送已核实（mira-code main 提交 457fe27，.gitignore 已在）。R2-02 整体仍 BLOCKED：五轮真实扬声器回声测试 0/5 待做。审查见 [Muse 审查补记](reviews/R2-02-smallwebrtc-muse-review.md)。03 仍未授权。
