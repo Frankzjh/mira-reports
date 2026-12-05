@@ -21,3 +21,5 @@
 - R2-02：非麦克风 ICE 已通，候选对 RTT 1 毫秒。下一步从真实浏览器五轮回声结果开始；若仍失败，保留浏览器状态再复核。独立声源插话和五分钟真人会话仍待实测。见 reports/R2-02-smallwebrtc.md。本轮不是 02 整体验收通过。
 
 - 2026-12-05 16:00 Muse 审查：非麦克风 ICE 对照诊断通过（ICE connected，RTT 0.001 秒）；代码推送已核实（mira-code main 提交 457fe27，.gitignore 已在）。R2-02 整体仍 BLOCKED：五轮真实扬声器回声测试 0/5 待做。审查见 [Muse 审查补记](reviews/R2-02-smallwebrtc-muse-review.md)。03 仍未授权。
+
+- 本轮 16:17 开始，做：续接真实页面声学复测，核对超时与结果文件，保留浏览器状态。
