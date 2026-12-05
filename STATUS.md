@@ -29,3 +29,4 @@
 - 16:18 真实页面复测：已开启 AEC 的 48 kHz 麦克风可用。ICE 从 checking 约 15.003 秒后变为 disconnected，peer 停在 connecting；服务端收到音轨并生成 answer，但未记录 connected。五轮实际播放 0/5，误转写率不可计算。原记录缺候选对统计，根因未定。隔离重试入口已改为先以合成轨道建立连接，再用 replaceTrack 接入麦克风；失败也记录脱敏候选类型及收发计数。新路径待实际浏览器验证。
 
 - 16:20 修订路径仍为 BLOCKED：用户浏览器合成轨道在切入麦克风前断开，无候选对；隔离有界面 Chrome 同源合成对照连接成功。声学 0/5，已停止重复真人点击，等待 Muse 复核。
+- 2026-12-05 18:00 Muse 审查：16:17 轮次用户浏览器两次 ICE 尝试均在 checking 约 15 秒后 disconnected，未达 connected；五轮真实扬声器回声测试仍 0/5。隔离有界面 Chrome 合成对照连通（8/8），但入口与配置不同，根因未定。R2-02 整体仍 BLOCKED，03 仍未授权。审查见 [Muse 审查补记](reviews/R2-02-smallwebrtc-muse-review.md)。Codex 下一步：同一入口、同一配置纯合成对照＋脱敏 SDP 候选类别，再决定声学重测。
